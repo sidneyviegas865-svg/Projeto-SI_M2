@@ -1,0 +1,66 @@
+body{
+background:#0a1a2f;
+color:white;
+font-family:Arial;
+margin:0;
+}
+
+nav{
+background:#1e3a5f;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:25px 50px;
+}
+
+.logo{
+color:white;
+font-size:26px;
+font-weight:bold;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+margin:0;
+padding:0;
+}
+
+nav li{
+margin-left:30px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-size:20px;
+}
+
+nav a:hover{
+color:#00d9ff;
+}
+
+.pergunta{
+background:#162b47;
+padding:25px;
+margin:25px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.5);
+}
+
+.pergunta p{
+font-size:20px;
+}
+
+.pergunta h2{
+font-size:28px;
+}
+
+.pergunta h3{
+font-size:22px;
+}
+
+.pergunta p{
+font-size:19px;
+line-height:1.6;
+}

@@ -1,0 +1,84 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+  background-color: #0a2b4d;
+  color: #fff;
+}
+
+h1 { 
+  margin-bottom: 40px; 
+}
+
+.simulacao {
+  background-color: #1a3c6a;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px auto;
+  width: 320px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+.simulacao p {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 5px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#btn1-click, #btn2-click, #btn3-click, #btn4-click {
+  background-color: #28a745;
+  color: white;
+}
+
+#btn1-ignore, #btn2-ignore, #btn3-ignore, #btn4-ignore {
+  background-color: #dc3545;
+  color: white;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+nav{
+background:#1e3a5f;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:25px 50px;
+}
+
+.logo{
+color:white;
+font-size:26px;
+font-weight:bold;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+margin:0;
+padding:0;
+}
+
+nav li{
+margin-left:30px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-size:20px;
+}
+
+nav a:hover{
+color:#00d9ff;
+}
